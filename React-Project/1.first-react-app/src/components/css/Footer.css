@@ -1,0 +1,35 @@
+.copyright{
+    align-items: center;
+    display: flex;
+}
+p{
+    /* display: block; */
+    margin: 0 auto;
+    padding: 0 auto;
+}
+.main-footer{
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    padding: 10px;
+}
+.foot-ul{
+    list-style-type: none;
+}
+.foot-li:hover{
+    opacity: 0.8;
+}
+.foot-li{
+    margin-bottom: 10px;;
+}
+.foot-li-main{
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+.defination-wrapper{
+    display: flex;
+}
+.defination{
+    /* justify-content: right; */
+    max-width: 500px;
+    margin:0;
+}

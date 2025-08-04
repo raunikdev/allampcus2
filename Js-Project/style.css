@@ -1,0 +1,78 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.input-something{
+    padding: 15px 10px 15px 10px;
+    border-radius: 23px;
+    border: none;
+    background-color: rgb(53, 53, 53);
+    color: white;
+    font-size: 16px;
+}
+p{
+    margin: 0;
+    display:inline-block;
+}
+.main-input{
+    margin: 10px auto 10px auto;
+}
+.alldiv{
+    margin: 0px auto;
+}
+.add{
+    background-color: rgb(53, 53, 53);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 100px;
+    font-size: 30px;
+    font-weight: 500;
+    cursor: pointer;
+
+}
+.add:hover{
+    /* height: 500px; */
+    
+}
+.goals{
+    list-style-type: none;
+    margin: 0;
+    padding: 10px 0 0 10px;
+}
+.list-el{
+    /* margin-bottom: 10px; */
+    display: inline-block;
+
+}
+.check-box{
+    border-radius: 50%;
+}
+.checkbox-list{
+    /* display: block; */
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    height: 30px;
+}
+.cross{
+    /* height: 30px;
+    width:30px; */
+    padding: 4px 8px;
+    background-color: rgb(37, 37, 37);
+    border-radius: 50%;
+    justify-content: right;
+    /* flex: 1; */
+    cursor: pointer;
+    color: rgb(168, 168, 168);
+}
+.cross:hover{
+    opacity: 0.8;
+}
+.cross:active{
+    background-color: rgb(75, 75, 75);
+}
+.empty{
+    flex: 1;
+}

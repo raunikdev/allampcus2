@@ -1,0 +1,104 @@
+body{
+    display: flex;
+    justify-content: center;
+}
+.carousel {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 1rem;
+  font-family: system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+}
+
+.slides {
+  position: relative;
+  min-height: 140px; /* avoid layout shift */
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.6s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1rem;
+  box-sizing: border-box;
+}
+
+.slide.active {
+  opacity: 1;
+  position: relative;
+}
+
+.quote {
+  margin: 0;
+  text-align: center;
+}
+
+.quote p {
+  font-size: 1.125rem;
+  font-style: italic;
+  margin: 0 0 0.5rem;
+}
+
+.attribution {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.author {
+  font-weight: 600;
+}
+
+.role {
+  font-weight: 400;
+  color: #666;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.nav-button {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  line-height: 1;
+}
+
+.nav-button:focus {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+
+.indicators {
+  display: flex;
+  gap: 6px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #555;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.dot.current {
+  background: #555;
+}
+
+.dot:focus {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}

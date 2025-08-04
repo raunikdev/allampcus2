@@ -1,0 +1,11 @@
+body{
+        background-color: #056c6ce8;
+}
+.navbar{
+    background-color: #056c6c75 !important;
+    backdrop-filter: blur(8px);
+}
+.card-img-top{
+    height: 400px;
+    width: 400px;
+}
